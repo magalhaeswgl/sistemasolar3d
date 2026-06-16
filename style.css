@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+canvas {
+    cursor: grab;
+}
+
+canvas:active {
+    cursor: grabbing;
+}
+
+/* Menu lateral minimalista */
+.planets-menu {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 10px 6px;
+    z-index: 200;
+    border: 1px solid rgba(255, 100, 50, 0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 80vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.planets-menu::-webkit-scrollbar {
+    width: 3px;
+}
+
+.planets-menu::-webkit-scrollbar-track {
+    background: #222;
+    border-radius: 3px;
+}
+
+.planets-menu::-webkit-scrollbar-thumb {
+    background: #ff6644;
+    border-radius: 3px;
+}
+
+.planet-btn {
+    background: rgba(20, 20, 40, 0.7);
+    border: none;
+    color: #ffcc88;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-family: monospace;
+    font-size: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.planet-btn:hover {
+    background: #ff6644;
+    color: #1a1a2e;
+    transform: scale(1.05);
+}
+
+.planet-btn.active {
+    background: #ff6644;
+    color: #1a1a2e;
+    box-shadow: 0 0 12px rgba(255, 100, 68, 0.5);
+}
+
+@media (max-width: 600px) {
+    .planet-btn {
+        padding: 4px 8px;
+        font-size: 8px;
+    }
+    .planets-menu {
+        right: 8px;
+        gap: 4px;
+    }
+}

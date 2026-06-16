@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Sistema Solar 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="planets-menu">
+        <button class="planet-btn sun-btn" data-planet="SOL">SOL</button>
+        <button class="planet-btn" data-planet="MERCÚRIO">MERCÚRIO</button>
+        <button class="planet-btn" data-planet="VÊNUS">VÊNUS</button>
+        <button class="planet-btn" data-planet="TERRA">TERRA</button>
+        <button class="planet-btn" data-planet="MARTE">MARTE</button>
+        <button class="planet-btn" data-planet="JÚPITER">JÚPITER</button>
+        <button class="planet-btn" data-planet="SATURNO">SATURNO</button>
+        <button class="planet-btn" data-planet="URANO">URANO</button>
+        <button class="planet-btn" data-planet="NETUNO">NETUNO</button>
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.128.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.128.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
